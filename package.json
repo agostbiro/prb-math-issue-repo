@@ -6,6 +6,7 @@
     "name": "Paul Razvan Berg",
     "url": "https://github.com/PaulRBerg"
   },
+  "type": "module",
   "bugs": {
     "url": "https://github.com/PaulRBerg/prb-math/issues"
   },
@@ -44,5 +45,8 @@
     "prettier:check": "prettier --check \"**/*.{json,md,yml}\"",
     "prettier:write": "prettier --write \"**/*.{json,md,yml}\"",
     "test": "forge test"
+  },
+  "dependencies": {
+    "hardhat": "^3.0.0-next.26"
   }
 }
