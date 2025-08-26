@@ -1,23 +1,31 @@
 export default {
-  paths: {
-    sources: "src",
-    tests: {
-      solidity: "test",
+"paths": {
+  "sources": "src",
+  "tests": {
+    "solidity": "test"
+  }
+},
+"solidity": {
+  "version": "0.8.26",
+  "settings": {
+    "metadata": {
+      "bytecodeHash": "none"
     },
-  },
-  solidity: {
-    version: "0.8.26",
-    settings: {
-      optimizer: {
-        enabled: true,
-        runs: 1000000,
-      },
-      evmVersion: "shanghai",
+    "optimizer": {
+      "enabled": true,
+      "runs": 10000
     },
-  },
-  solidityTest: {
-    fuzz: {
-      runs: 256,
-    },
-  },
+    "evmVersion": "shanghai"
+  }
+},
+"test": {
+  "solidity": {
+    "allowInternalExpectRevert": true,
+    "fuzz": {
+      "runs": 256,
+      "seed": "0x1234"
+    }
+  }
+}
 };
+
